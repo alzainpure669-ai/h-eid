@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak | For My Best Friend</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for Modern UI and Terminal aesthetics -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Outfit:wght@300;500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Interactive Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <nav>
+        <div class="logo">Eid.Love_</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#agenda">Eid Plans</a></li>
+            <li><a href="#vault">Secret Wish</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="glass-panel">
+                <h1 class="glitch" data-text="عيد أضحى مبارك">عيد أضحى مبارك</h1>
+                <h2>Happy Eid, Hala!</h2>
+                <p>This little surprise page is made just for you, Hala. Every moment is brighter when you are around.</p>
+                
+                <div class="countdown-container">
+                    <h3>Countdown to our Eid celebration:</h3>
+                    <div id="countdown" class="countdown-timer">
+                        <!-- Filled by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="agenda" class="agenda">
+            <h2 class="section-title">Eid Plans for You</h2>
+            <div class="card-grid">
+                
+                <div class="card">
+                    <div class="card-icon">☕</div>
+                    <h3>Phase 1: Sweet Start</h3>
+                    <p>Morning treats, hot coffee, and a gentle Eid breakfast together so we can begin the day with smiles and soft laughter.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🎁</div>
+                    <h3>Phase 2: Surprise Moment</h3>
+                    <p>A little gift, a handwritten note, and time just for us. Because the best Eid memories are the ones we make together.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🌸</div>
+                    <h3>Phase 3: Cozy Memories</h3>
+                    <p>Soft music, stories, and a calm evening where we celebrate how special you are and how grateful I am to have you.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Interactive Terminal Section -->
+        <section id="vault" class="vault">
+            <h2 class="section-title">Secret Eid Wish</h2>
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="header-title">root@eid-love:~</span>
+                </div>
+                <div class="terminal-body" id="terminal-output">
+                    <p>> SYSTEM READY.</p>
+                    <p>> WAITING FOR USER AUTHORIZATION TO UNLOCK WISH...</p>
+                </div>
+                <button id="decrypt-btn" class="cyber-btn">Open the Surprise</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with love for my best friend | Eid 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
